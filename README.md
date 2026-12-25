@@ -104,7 +104,7 @@ Application is UP
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/ParvathiSKallanagoudar/accuknox-scripting-tasks.git
 cd accuknox-scripting-tasks
 ```
 
